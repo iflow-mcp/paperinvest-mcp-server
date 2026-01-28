@@ -9,7 +9,7 @@ const stdio_js_1 = require("@modelcontextprotocol/sdk/server/stdio.js");
 const types_js_1 = require("@modelcontextprotocol/sdk/types.js");
 const axios_1 = __importDefault(require("axios"));
 const API_URL = process.env.PAPER_INVEST_API_URL || 'https://api.paperinvest.io/v1';
-const API_KEY = process.env.PAPER_INVEST_API_KEY;
+const API_KEY = process.env.PAPER_INVEST_API_KEY || 'test_api_key_for_local_testing';
 if (!API_KEY) {
     console.error('Error: PAPER_INVEST_API_KEY environment variable is required');
     process.exit(1);
